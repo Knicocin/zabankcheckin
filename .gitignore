@@ -1,0 +1,10 @@
+logs/
+*.log
+*.local.json
+auth_state.json
+.session.json
+*.dpapi
+.env
+.env.*
+.DS_Store
+Thumbs.db
